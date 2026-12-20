@@ -128,6 +128,14 @@ footer.site p{margin:6px 0 0}
 /* a Latin-styled kicker holding an Arabic name: drop the caps tracking */
 .hero .name-en:lang(ar){text-transform:none;letter-spacing:0;font-size:19px}
 
+/* book cover: a small plate in the list, a floated plate on the work page */
+figure.cover{max-width:200px;margin:8px 0 20px;margin-inline-end:28px;background:#fff;border:1px solid var(--line);border-radius:2px;box-shadow:var(--shadow)}
+figure.cover img{display:block;width:100%;height:auto}
+[dir="rtl"] figure.cover{float:right}
+[dir="ltr"] figure.cover{float:left}
+img.thumb{display:block;width:96px;height:120px;object-fit:cover;background:#fff;border:1px solid var(--line);border-radius:2px;box-shadow:var(--shadow)}
+.row.cover-row{grid-template-columns:max-content 1fr max-content;align-items:start;gap:22px}
+
 @media(max-width:720px){
   body{font-size:16.5px;line-height:1.75}
   header.site .bar{padding:16px 18px 14px;gap:8px 16px}
@@ -141,6 +149,9 @@ footer.site p{margin:6px 0 0}
   .row{grid-template-columns:1fr;gap:6px}
   .year{order:-1}
   footer.site{padding:18px 18px 0}
+  .row.cover-row{grid-template-columns:max-content 1fr}
+  .row.cover-row .year{grid-column:1 / -1}
+  figure.cover{float:none;max-width:170px;margin:8px auto 18px}
 }
 @media print{
   header.site,nav.main,.lang,footer.site{display:none}
