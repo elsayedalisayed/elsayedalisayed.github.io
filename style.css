@@ -123,6 +123,11 @@ footer.site p{margin:6px 0 0}
 .facts dt{font-size:12.5px;letter-spacing:.08em;color:var(--muted);margin:0 0 4px}
 .facts dd{margin:0;font-size:16px;color:var(--navy-2);font-weight:600}
 
+/* inline cross-links inside a note: separate them in both directions */
+.note a + a::before{content:"·";margin:0 10px;color:var(--muted)}
+/* a Latin-styled kicker holding an Arabic name: drop the caps tracking */
+.hero .name-en:lang(ar){text-transform:none;letter-spacing:0;font-size:19px}
+
 @media(max-width:720px){
   body{font-size:16.5px;line-height:1.75}
   header.site .bar{padding:16px 18px 14px;gap:8px 16px}
