@@ -218,7 +218,7 @@
   </url>
   <url>
     <loc>https://elsayedalisayed.github.io/en/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/"/>
@@ -227,7 +227,7 @@
   </url>
   <url>
     <loc>https://elsayedalisayed.github.io/en/biography.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/biography.html"/>
@@ -236,7 +236,7 @@
   </url>
   <url>
     <loc>https://elsayedalisayed.github.io/en/books.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/books.html"/>
@@ -245,7 +245,7 @@
   </url>
   <url>
     <loc>https://elsayedalisayed.github.io/en/research.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/research.html"/>
@@ -542,50 +542,110 @@
   </url>
   <url>
     <loc>https://elsayedalisayed.github.io/qualifications.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/qualifications.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsayedalisayed.github.io/en/qualifications.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elsayedalisayed.github.io/qualifications.html"/>
   </url>
   <url>
     <loc>https://elsayedalisayed.github.io/experience.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/experience.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsayedalisayed.github.io/en/experience.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elsayedalisayed.github.io/experience.html"/>
   </url>
   <url>
     <loc>https://elsayedalisayed.github.io/tools.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/tools.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsayedalisayed.github.io/en/tools.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elsayedalisayed.github.io/tools.html"/>
   </url>
   <url>
     <loc>https://elsayedalisayed.github.io/conferences.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/conferences.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsayedalisayed.github.io/en/conferences.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elsayedalisayed.github.io/conferences.html"/>
   </url>
   <url>
     <loc>https://elsayedalisayed.github.io/grants.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/grants.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsayedalisayed.github.io/en/grants.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elsayedalisayed.github.io/grants.html"/>
   </url>
   <url>
     <loc>https://elsayedalisayed.github.io/citations.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/citations.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsayedalisayed.github.io/en/citations.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsayedalisayed.github.io/citations.html"/>
+  </url>
+  <url>
+    <loc>https://elsayedalisayed.github.io/en/qualifications.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/qualifications.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsayedalisayed.github.io/en/qualifications.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsayedalisayed.github.io/qualifications.html"/>
+  </url>
+  <url>
+    <loc>https://elsayedalisayed.github.io/en/experience.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/experience.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsayedalisayed.github.io/en/experience.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsayedalisayed.github.io/experience.html"/>
+  </url>
+  <url>
+    <loc>https://elsayedalisayed.github.io/en/tools.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/tools.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsayedalisayed.github.io/en/tools.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsayedalisayed.github.io/tools.html"/>
+  </url>
+  <url>
+    <loc>https://elsayedalisayed.github.io/en/conferences.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/conferences.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsayedalisayed.github.io/en/conferences.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsayedalisayed.github.io/conferences.html"/>
+  </url>
+  <url>
+    <loc>https://elsayedalisayed.github.io/en/grants.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/grants.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsayedalisayed.github.io/en/grants.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsayedalisayed.github.io/grants.html"/>
+  </url>
+  <url>
+    <loc>https://elsayedalisayed.github.io/en/citations.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/citations.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsayedalisayed.github.io/en/citations.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elsayedalisayed.github.io/citations.html"/>
   </url>
 </urlset>

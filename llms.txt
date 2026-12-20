@@ -20,16 +20,27 @@
 - الأبحاث: https://elsayedalisayed.github.io/research.html
 - الإسهامات: https://elsayedalisayed.github.io/contributions.html
 - الإعلام الأكاديمي: https://elsayedalisayed.github.io/media.html
+- المؤهلات العلمية: https://elsayedalisayed.github.io/qualifications.html
+- المسار المهني: https://elsayedalisayed.github.io/experience.html
+- أدوات القياس: https://elsayedalisayed.github.io/tools.html
+- المؤتمرات والندوات: https://elsayedalisayed.github.io/conferences.html
+- المشاريع والمنح: https://elsayedalisayed.github.io/grants.html
+- الاستشهادات والأثر البحثي: https://elsayedalisayed.github.io/citations.html
+- مقياس تقدير المعلم لصعوبات القراءة: https://elsayedalisayed.github.io/instrument.html
 - English: https://elsayedalisayed.github.io/en/
+- English biography sections: https://elsayedalisayed.github.io/en/biography.html (with qualifications, career, instruments, conferences, grants and citations pages under /en/)
 
 ## الكتب
 
 1. اضطراب الانتباه لدى الأطفال: أسبابه وتشخيصه وعلاجه — مع د. فائقة محمد بدر، القاهرة: مكتبة النهضة المصرية، ١٩٩٩.
 2. الإدراك الحسي البصري والسمعي — مع د. فائقة محمد بدر، القاهرة: مكتبة النهضة المصرية، ٢٠٠١.
 3. قضايا معاصرة في التربية الخاصة — مع د. إيهاب عبد العزيز الببلاوي، الرياض: مكتبة دار الزهراء، ٢٠٠٨.
-4. صعوبات القراءة — ٢٠٠٩.
+4. صعوبات القراءة — الرياض: دار الزهراء، ٢٠١٠.
 5. علم النفس المعرفي — الرياض: دار الزهراء، ٢٠١٠.
 6. مناهج واستراتيجيات تدريس ذوي الاحتياجات الخاصة — مع د. إيهاب الببلاوي ود. حسن أحمد مسلم، الرياض: دار الزهراء، ٢٠١٠، الطبعة الرابعة ٢٠١٤.
+7. مناهج ذوي الاحتياجات الخاصة وأسس بنائها — مع د. إيهاب الببلاوي ود. حسن أحمد مسلم، الإسكندرية: مكتبة ميرنا، ٢٠١٠.
+8. إدارة وضبط السلوك — الرياض: دار الزهراء للنشر والتوزيع، الطبعة الأولى ٢٠١٢.
+9. التربية الخاصة: مداخل نظرية ودراسات تطبيقية — الرياض: دار الزهراء، ٢٠١٢.
 
 ## الأبحاث
 
