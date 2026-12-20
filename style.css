@@ -126,7 +126,7 @@ footer.site p{margin:6px 0 0}
 /* inline cross-links inside a note: separate them in both directions */
 .note a + a::before{content:"·";margin:0 10px;color:var(--muted)}
 /* a Latin-styled kicker holding an Arabic name: drop the caps tracking */
-.hero .name-en:lang(ar){text-transform:none;letter-spacing:0;font-size:19px}
+.hero .name-en[lang="ar"]{text-transform:none;letter-spacing:0;font-size:19px}
 
 /* book cover: a small plate in the list, a plate beside the facts on the work page */
 .covergrid{display:grid;grid-template-columns:max-content 1fr;gap:8px 28px;align-items:start;margin-top:12px}
