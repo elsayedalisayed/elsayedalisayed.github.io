@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://elsayedalisayed.github.io/books.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/books.html"/>
@@ -209,7 +209,7 @@
   </url>
   <url>
     <loc>https://elsayedalisayed.github.io/works/book-03.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/works/book-03.html"/>
@@ -236,7 +236,7 @@
   </url>
   <url>
     <loc>https://elsayedalisayed.github.io/en/books.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/books.html"/>
@@ -281,7 +281,7 @@
   </url>
   <url>
     <loc>https://elsayedalisayed.github.io/works/book-04.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/works/book-04.html"/>
@@ -317,7 +317,7 @@
   </url>
   <url>
     <loc>https://elsayedalisayed.github.io/works/book-08.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/works/book-08.html"/>
@@ -334,6 +334,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://elsayedalisayed.github.io/works/book-09.html"/>
   </url>
   <url>
+    <loc>https://elsayedalisayed.github.io/works/book-10.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/works/book-10.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsayedalisayed.github.io/en/works/book-10.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsayedalisayed.github.io/works/book-10.html"/>
+  </url>
+  <url>
+    <loc>https://elsayedalisayed.github.io/en/works/book-10.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/works/book-10.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elsayedalisayed.github.io/en/works/book-10.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elsayedalisayed.github.io/works/book-10.html"/>
+  </url>
+  <url>
     <loc>https://elsayedalisayed.github.io/en/works/book-07.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -344,7 +362,7 @@
   </url>
   <url>
     <loc>https://elsayedalisayed.github.io/en/works/book-08.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/works/book-08.html"/>
@@ -506,7 +524,7 @@
   </url>
   <url>
     <loc>https://elsayedalisayed.github.io/en/works/book-03.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/works/book-03.html"/>
@@ -515,7 +533,7 @@
   </url>
   <url>
     <loc>https://elsayedalisayed.github.io/en/works/book-04.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://elsayedalisayed.github.io/works/book-04.html"/>
