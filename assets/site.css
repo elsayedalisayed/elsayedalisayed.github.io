@@ -87,3 +87,17 @@ h3.work-title a:hover{border-bottom:1px solid var(--navy)}
 .hero.text{grid-template-columns:1fr;padding:44px 0 26px}
 @media(max-width:820px){ .hero.text{grid-template-columns:1fr;padding:26px 0 18px} }
 span[dir="ltr"]{white-space:nowrap}
+
+/* book cover beside its metadata block */
+.covergrid{display:flex;flex-wrap:wrap;gap:22px 30px;align-items:flex-start;margin:0 0 30px}
+.covergrid figure.cover{margin:0;flex:0 0 200px;max-width:100%}
+.covergrid figure.cover img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px;background:#fff;box-shadow:0 2px 10px rgba(14,34,56,.10)}
+.covergrid dl{flex:1 1 300px;min-width:0;margin:0;display:grid;grid-template-columns:170px 1fr;gap:12px 26px;max-width:none}
+.covergrid dl dt{color:var(--muted);font-size:15px}
+.covergrid dl dd{margin:0}
+@media(max-width:820px){
+ .covergrid{gap:18px 22px}
+ .covergrid figure.cover{flex:0 0 160px}
+ .covergrid dl{grid-template-columns:1fr;gap:4px}
+ .covergrid dl dd{margin:0 0 12px}
+}
